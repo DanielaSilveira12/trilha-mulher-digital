@@ -1,0 +1,3 @@
+Lista e definição de termos utilizados em Cibersegurança:
+- Phishing: Um e-mail de phishing é uma mensagem fraudulenta que imita instituições legítimas (como bancos ou empresas) para roubar seus dados ou dinheiro.
+- Exploit: é um código ou programa projetado para tirar proveito de uma falha de segurança ou vulnerabilidade em um sistema, software ou hardware. Atuam como uma chave mestra para a porta de entrada que o programador do software deixou sem trancar.
